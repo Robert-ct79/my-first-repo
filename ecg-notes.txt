@@ -2,3 +2,8 @@
 
 ECG (electrocardiogram) measures the electrical activiti of the heart.
 It is one of the most common diagnostic tools in cardiology
+
+## Key components
+- P wave
+- QRS complex
+- T wave
